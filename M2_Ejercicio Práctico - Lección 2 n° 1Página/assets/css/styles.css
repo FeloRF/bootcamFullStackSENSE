@@ -1,0 +1,16 @@
+/* 5a. Regla mínima para forzar el fondo. 
+       Usamos un selector MÁS ESPECÍFICO (body.bg-light) 
+       para ganar al .bg-light de Bootstrap que está fallando. */
+body.bg-light {
+  background-color: lightblue !important;
+}
+
+/* 5c. Regla mínima para forzar el tamaño de la imagen */
+.main-image {
+  width: 400px;
+  height: 300px;
+  object-fit: cover; 
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
